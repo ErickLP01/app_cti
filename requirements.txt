@@ -1,0 +1,17 @@
+# pip install -r .\requirements.txt
+django==5.2.7
+# pip install django
+django-environ==0.12.0 
+# pip install django-environ
+django-cors-headers==4.9.0 
+# pip install django-cors-headers
+djangorestframework==3.16.1 
+# pip install djangorestframework
+pillow==12.0.0 
+# pip install pillow
+django-storages==1.14.6
+# pip install django-storages
+django-ckeditor==6.7.3
+# pip install django-ckeditor
+psycopg2==2.9.11
+# pip install psycopg2
